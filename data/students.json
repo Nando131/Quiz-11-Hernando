@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Andi Saputra",
+    "age": 16,
+    "major": "RPL"
+  },
+  {
+    "id": 2,
+    "name": "Budi Santoso",
+    "age": 17,
+    "major": "TKJ"
+  }
+]
